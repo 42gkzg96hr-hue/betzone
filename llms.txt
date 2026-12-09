@@ -18,6 +18,16 @@ These pages are written from budget speeches, acts of parliament, court judgment
 - [Nigeria 2026: there is no federal regulator any more](https://betzonebet.com/world/1win-nigeria.html): the Supreme Court judgment of 22 November 2024, state-level licensing, the federation of state regulators, and the Lagos public licence list.
 - [Burkina Faso: the state runs its own book](https://betzonebet.com/world/1win-burkina-faso.html): LONAB's monopoly and its online launch, the 15% levy under article 225 of the tax code, and which mobile money rails are licensed by the BCEAO.
 
+## Payment mechanics in francophone Africa (French)
+
+These pages are written in French for the markets they cover, and are built on primary sources that competing guides do not cite.
+
+- [Retrait 1win au Burkina Faso](https://betzonebet.com/world/retrait-1win-burkina-faso.html): the published Orange Money Burkina tariff grid. Funding a betting account is a merchant payment and is free up to 500,000 FCFA; the 1% commonly attributed to the bookmaker is in fact the cash-out fee charged by the operator at an agent. Moov Africa Burkina publishes no tariff grid, so no Moov figure is quoted.
+- [Depot et retrait 1win au Burkina Faso](https://betzonebet.com/world/depot-retrait-1win-burkina-faso.html): nine competing guides give five different deposit minimums for the same operator, none sourced. Lists them side by side and gives the BCEAO-licensed rails.
+- [1win Guinee: depot et retrait en GNF](https://betzonebet.com/world/1win-guinee-depot-retrait.html): a Guinean betting account is not held in francs guineens, so a conversion happens in both directions. Uses the daily BCRG fixing as the reference and gives a three-step method to measure the applied rate. Orange Guinee publishes no accessible tariff grid.
+- [1win Niger: depot et retrait en francs CFA](https://betzonebet.com/world/1win-niger-depot-retrait.html): the BCEAO daily rate shows the euro fixed at 655.957 both ways while the dollar carries a buy/sell spread of about 1.15%. The currency an account is denominated in therefore changes what the player pays. BCEAO publishes separate rates for transfers and for manual exchange.
+- [1win Tchad: depot, retrait et billets ayant cours legal](https://betzonebet.com/world/1win-tchad-depot-retrait.html): Chad uses the central African franc (XAF, BEAC), not the west African franc (XOF, BCEAO) — two distinct currencies that do not circulate in each other. BEAC has demonetised the type 92, 82 and 72 banknote ranges, which matters when collecting winnings in cash from an agent.
+
 ## How the numbers work
 
 - [Bookmaker margin calculator](https://betzonebet.com/calculateur-marge-bookmaker.html): enter three 1X2 odds, get the implied probabilities, the overround and the fair odds. Runs entirely in the browser, nothing stored.
